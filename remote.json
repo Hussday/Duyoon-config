@@ -1,15 +1,9 @@
 {
   "assistant": "الرقم قبل الصنف هو مبلغه لا وزنه. «قيد على فلان» معناه عليه.",
   "assistant_until": "",
-  "cards": [
-    {
-      "title": "📒 دفتر اليومية",
-      "target": "DAYBOOK",
-      "until": "2027-01-15"
-    }
-  ],
+  "cards": [],
   "update": {
-    "versionCode": 14,
-    "url": "https://github.com/Hussday/duyoon-releases/releases/download/v14/Duyoon_v14.apk"
+    "versionCode": 20,
+    "url": "https://github.com/Hussday/duyoon-releases/releases/download/v20/Duyoon_v20.apk"
   }
 }
